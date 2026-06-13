@@ -2,8 +2,9 @@
 
 🎓 MS Data Science Graduate from Montclair State University
 
-📊 Aspiring Data Analyst | Data Scientist
+📊 Passionate about Analytics, Business Intelligence, and Machine Learning
 
+🔍 Seeking Data Analyst and Data Scientist opportunities
 📍 New Jersey, USA
 
 ---
